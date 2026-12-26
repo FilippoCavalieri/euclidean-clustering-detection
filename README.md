@@ -33,7 +33,7 @@ Tasks evaluated (evaluated over 15 points):
     make
     ./cluster_extraction
 
-# IMPORTANT:
+# IMPORTANT
 You have to change the following line of code:
 
     std::vector<boost::filesystem::path> stream(boost::filesystem::directory_iterator{"/media/nacho/DATA/Sensors/pcl/dataset_1/"},
